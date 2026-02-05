@@ -1,18 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Student Management Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Basic Styling -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1e293b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #334155;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
 </head>
+
 <body>
-   <main>
-    <div class="container">
-      <h1>Kaam</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
-      <button class="btn">Get Started</button>
+
+<header>
+    <h1>Student Management System</h1>
+    <p>Simple HTML Dashboard</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Students</a>
+    <a href="#">Courses</a>
+    <a href="#">Results</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+    <h2>Dashboard Overview</h2>
+
+    <div class="card">
+        <h3>Total Students</h3>
+        <p>1200</p>
     </div>
-  <script src="script.js"></script>
+
+    <div class="card">
+        <h3>Total Courses</h3>
+        <p>25</p>
+    </div>
+
+    <div class="card">
+        <h3>Active Teachers</h3>
+        <p>40</p>
+    </div>
+</section>
+
+<section>
+    <h2>Student List</h2>
+
+    <!-- STUDENT CARD START -->
+    <div class="card">
+        <h3>Student Name: Rahul Kumar</h3>
+        <p>Roll No: 101</p>
+        <p>Course: B.Tech</p>
+        <p>Status: Active</p>
+    </div>
+    <!-- STUDENT CARD END -->
+
+    <div class="card">
+        <h3>Student Name: Aman Verma</h3>
+        <p>Roll No: 102</p>
+        <p>Course: BCA</p>
+        <p>Status: Active</p>
+    </div>
+
+    <div class="card">
+        <h3>Student Name: Neha Singh</h3>
+        <p>Roll No: 103</p>
+        <p>Course: MCA</p>
+        <p>Status: Inactive</p>
+    </div>
+
+</section>
+
+<section>
+    <h2>Courses</h2>
+
+    <div class="card">
+        <h3>Course Name: Web Development</h3>
+        <p>Duration: 6 Months</p>
+        <p>Instructor: Ashutosh</p>
+    </div>
+
+    <div class="card">
+        <h3>Course Name: Data Structures</h3>
+        <p>Duration: 4 Months</p>
+        <p>Instructor: Rahul</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Student Management System</p>
+</footer>
+
 </body>
 </html>
